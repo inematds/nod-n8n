@@ -22,6 +22,34 @@ Material educativo del INEMA, público y gratuito. La documentación indica que 
 - [Verificador](ferramentas/checar_servidor.sh) y [prueba](ferramentas/test_checar_servidor.sh): verificación local, sin instalación.
 
 
+## Cuánto cuesta
+
+La guía, el kit y Nod son gratis. Tú pagas el modelo de IA: suscripción a ChatGPT Plus o Pro, o clave de API, que cobra por uso. Un modelo local no tiene ese cobro. El servidor alquilado es opcional y se paga aparte. Revisa los precios en los sitios oficiales.
+
+- **🧠 IA:** Resume correos, prepara reuniones, crea borradores y revisa permisos. Con ChatGPT Plus o Pro, gasta la cuota de tu plan.
+- **⚙️ Programa, sin IA:** Instalar y abrir la aplicación Nod no gasta IA; el verificador de servidor y el script de instalación tampoco.
+- **🔌 Servicio externo:** La clave de API del modelo cobra por uso. Las apps conectadas pasan por n8n y Composio; el kit no informa el precio de esa conexión.
+
+## Qué incluye el kit
+
+Este kit te ayuda a empezar a usar Nod con límites claros: consejos, pedidos listos, listas de verificación y ayuda para quienes quieren dejarlo en un servidor. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[12 pedidos listos (en portugués)](TAREFAS.md)**: trae textos para pegar en Nod, como resumir correos, y muestra qué aprobar y el riesgo de cada uno.
+- **[25 consejos para empezar (en portugués)](DICAS.md)**: explica cómo elegir el modelo, conectar aplicaciones, cuidar la privacidad y evitar trampas.
+- **[Lista para instalar en la computadora (en portugués)](checklists/instalar-desktop.md)**: guía la instalación en Mac, Windows o Linux, desde los requisitos del sistema hasta la primera tarea.
+- **[Lista de seguridad del primer día (en portugués)](checklists/seguranca-primeiro-dia.md)**: muestra qué revisar en privacidad, gastos, contraseñas, memoria y permisos.
+- **[Guía y lista para servidor (en portugués)](VPS.md)**: enseña a dejar Nod en un servidor Linux alquilado, con acceso privado y copia de seguridad.
+- **[Verificador de servidor](ferramentas/checar_servidor.sh)**: revisa procesador, memoria, disco y programas requeridos, y dice qué está bien o qué falta, sin instalar nada.
+- **[Instalador para servidor](ferramentas/nod_vps.sh)**: instala Nod por SSH (conexión segura a distancia), muestra el estado, actualiza y hace copia de seguridad.
+
+**Qué viene incluido**
+
+- **[Comparación con otros agentes (en portugués)](COMPARA.md)**: compara Nod con tres agentes en datos, costos y control, solo según lo que dice la documentación de Nod.
+- **[Hechos y fuentes (en portugués)](FATOS.md)**: reúne las afirmaciones y las cifras del kit, con la página de la documentación de donde salió cada una.
+- **[Pruebas de las herramientas](ferramentas/test_nod_vps.sh)**: revisa el verificador y el instalador con casos simulados, sin conectarse a ningún servidor.
+
 ## El proceso, de principio a fin
 
 1. Lee FATOS.md y sus salvedades. La fecha de lanzamiento y la versión del contexto no se confirmaron en las páginas consultadas.

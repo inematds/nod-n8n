@@ -22,6 +22,34 @@ Educational material from INEMA, free and open to the public. The documentation 
 - [Checker](ferramentas/checar_servidor.sh) and [test](ferramentas/test_checar_servidor.sh): local checks, no installation required.
 
 
+## How much it costs
+
+The guide, the kit, and Nod are free. You pay for the AI model: a ChatGPT Plus or Pro subscription, or an API key, which charges by usage. A local model doesn't have that charge. A rented server is optional and paid separately. Check the prices on the official websites.
+
+- **🧠 AI:** Summarizes emails, prepares for meetings, creates drafts, and reviews permissions. With ChatGPT Plus or Pro, it uses your plan's quota.
+- **⚙️ Software, no AI:** Installing and opening the Nod app doesn't use AI; neither do the server checker and the installation script.
+- **🔌 External service:** A model API key charges by usage. Connected apps go through n8n and Composio; the kit doesn't state the price of that connection.
+
+## What’s in the kit
+
+This kit helps you start using Nod with clear limits: tips, ready-made requests, checklists, and help for anyone who wants to run it on a server. Here’s what you get:
+
+**The main pieces**
+
+- **[12 ready-made requests (in Portuguese)](TAREFAS.md)**: provides text to paste into Nod, such as summarizing emails, and shows what to approve and the risk of each one.
+- **[25 tips to get started (in Portuguese)](DICAS.md)**: explains how to choose the model, connect apps, protect your privacy, and avoid common pitfalls.
+- **[Checklist for installing on your computer (in Portuguese)](checklists/instalar-desktop.md)**: guides you through installation on Mac, Windows, or Linux, from the system requirements to your first task.
+- **[First-day security checklist (in Portuguese)](checklists/seguranca-primeiro-dia.md)**: shows what to review for privacy, spending, passwords, memory, and permissions.
+- **[Server guide and checklist (in Portuguese)](VPS.md)**: teaches you how to run Nod on a rented Linux server, with private access and backups.
+- **[Server checker](ferramentas/checar_servidor.sh)**: checks the processor, memory, disk, and required programs, and tells you what is in place or missing, without installing anything.
+- **[Server installer](ferramentas/nod_vps.sh)**: installs Nod over SSH (a secure remote connection), shows its status, updates it, and makes backups.
+
+**What else is included**
+
+- **[Comparison with other agents (in Portuguese)](COMPARA.md)**: compares Nod with three agents on data, costs, and control, based only on what the Nod documentation says.
+- **[Facts and sources (in Portuguese)](FATOS.md)**: gathers the kit's claims and figures, with the documentation page each one came from.
+- **[Tool tests](ferramentas/test_nod_vps.sh)**: checks the checker and the installer with simulated cases, without connecting to any server.
+
 ## The process, from start to finish
 
 1. Read FATOS.md and its caveats. The release date and context version have not been confirmed on the pages consulted.
